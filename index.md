@@ -21,12 +21,12 @@ While persistent identifiers are already being assigned to facilities and resear
 
 ***Recommendations***
 * [Recommendations Toward a Framework for Adoption and Use of Persistent Identifiers for Research Facilities, Platforms, and Instruments](https://doi.org/10.5281/zenodo.18436644), 2026-02-02.
-* Mayernik, Matthew, et al. [The Lifecycle of Persistent Identifiers (PIDs) for Research Facilities](https://doi.org/10.5281/zenodo.24358323). 2026-11-19.
+* [The Lifecycle of Persistent Identifiers (PIDs) for Research Facilities](https://doi.org/10.5281/zenodo.24358323). (Slides.) 2026-11-19.
 
 ***Articles***
 * Mayernik, Matthew, Andrew Johnson, Renaine Julian, Matthew Murray, Claudius Mundoma, Aditya Ranganath, and Greg Stossmeister. “[Persistent Identifiers for Instruments and Facilities: Current State, Challenges, and Opportunities](https://doi.org/10.7191/jeslib.964).” Journal of eScience Librarianship 13 (3): e964. 2024-12-03. 
 * Mayernik, Matthew, Johnson, Andrew, Julian, Retanine, Mundoma, Claudius, Murray, Matthew, and Ranganath, Aditya. "[Persistent Identification of Facilities and Instruments within Scholarly Infrastructure](https://doi.org/10.1002/pra2.1476)." Proceedings of the Association for Information Science and Technology, 62: 1587-1589. 2025-10.
-* Johnson, Andrew. "[Persistent Identifiers Aren’t Magic: That's a Good Thing](https://crln.acrl.org/index.php/crlnews/article/view/27599/35338)." College & Research Libraries News, 87.11 (2026): 483. 2026-12-18.
+* Johnson, Andrew. "[Persistent Identifiers Aren’t Magic: That's a Good Thing](https://crln.acrl.org/index.php/crlnews/article/view/27599/35338)." College & Research Libraries News, 87.11: 483. 2026-12-18.
 
 ***Presentations***
 
